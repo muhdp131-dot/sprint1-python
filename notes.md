@@ -7,3 +7,9 @@
 ##DAY 2
 - / it for devide and it express both side,decimal and non decimal
 - // it for express only non decimal side
+- '%' it for express remainings
+
+# Errors
+ -zero division error
+ -invalid operator
+ -value error 
