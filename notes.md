@@ -10,6 +10,17 @@
 - '%' it for express remainings
 
 # Errors
- -zero division error
- -invalid operator
- -value error 
+ -zero division error when devide by zero
+ -invalid operator when enter non existing operator
+ -value error when enter another type value
+
+##DAY 3
+- python strings are immutable  soi we cant change any letters of string so if 
+  we try to change s="string" to "xtring" we can't use use s[0] =x then occur   
+  an error then we can understand it is immutable
+
+#Errors
+ -type error when try to change string letter
+ -without enter name it successfully working
+ -index error when enter non existing index
+ 
