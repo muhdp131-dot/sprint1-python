@@ -24,3 +24,13 @@
  -without enter name it successfully working
  -index error when enter non existing index
  
+##DAY 4
+- if ,if it is true it accept condition in that and skip all other
+- elif ,it is the mix of else and if so it activate when if is fale 
+- else ,it works when last when all other coditions are false
+
+#Errors
+ -we fixed zero division error
+ -And we also fixed invalid operator error
+ -but value error stil occur 
+ -when we added nothing in number then value error occur
