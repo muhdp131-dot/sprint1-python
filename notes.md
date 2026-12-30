@@ -34,3 +34,22 @@
  -And we also fixed invalid operator error
  -but value error stil occur 
  -when we added nothing in number then value error occur
+
+##DAY 5
+- while it continue loop till it turn to fslse
+- for, it continue loop till list full or range full
+- break, it for break the loop when find condition corrected answer
+- continue to skip condionly corrected selected statement
+
+#spec
+- input - select 1, 2 or 3 from menu
+- output - if select 1 add task selected 
+- 	   if select 2 view tasks selected
+	   if select 3 goodbye and end
+- EDGE case - if enter something like 4,-1,"",abc save from crash
+
+#Errors
+- we solved valu error with dont give int and else
+- we solved empty problem with continue
+
+
