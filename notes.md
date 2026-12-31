@@ -52,4 +52,24 @@
 - we solved valu error with dont give int and else
 - we solved empty problem with continue
 
+## DAY 6
+- unike string lists are mutable
+- append() used for add something to list 
+- len() for count items in list
+- enumerate () for likst items with number
+
+#spec
+- input - select 1, 2 or 3
+- output -if select 1 give add task option
+	  if select 2 give view option
+          if select 3 exit 
+- edge case -if list empty and he select 2 then dont crash
+             if entered empty text stop from adding 
+            -if enter invalid option then repeat show menu
+   
+#mistake
+ - we saved from empty list crashing and empty input crashing by strip and condition
+ - we tested append trap (a,= a.append()
+ - we faced a problem when refresh data disappear
+
 

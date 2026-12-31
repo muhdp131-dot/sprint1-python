@@ -1,3 +1,5 @@
+tasks = []
+
 while True:
 	print("\n---DAILY TASK MENU---")
 	print("1.Add Task")
@@ -12,9 +14,20 @@ while True:
 		continue
 
 	if choice == "1":
-		print(">>[Add Task] selected [Coming Soon tomarrow")
+		new_task =  input("Enter a Task : ").strip()
+		if new_task == "":
+			print("Error :Task Cannot be empty")
+		else:
+			tasks.append(new_task)
+			print(f"{new_task} successfolly added(total tasks = {len(tasks)})")
+
 	elif choice == "2":
-		print(">> [View Tasks] selected [coming tomarrow")
+		if not tasks:
+			print("No Tasks yet, Add one first")
+		else:
+			print('\nYour Tasks : ')
+			for index, task in enumerate(tasks, start=1):
+				print(f"{index}. {task}")
 	elif choice == "3":
 		print("GoodBye!,Keep your strike Everyday")
 		break
